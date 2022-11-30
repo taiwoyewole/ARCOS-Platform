@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a change to a module or the control loop
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      options: [Predict, Remediate, Govern, Traffic, Carbon, Loop/Bus, Docs, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What can't be done today, in operational terms?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How should it work, and how does it interact with the other modules in the same cycle?

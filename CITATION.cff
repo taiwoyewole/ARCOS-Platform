@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use ARCOS in research, please cite it as below."
+title: "ARCOS: Autonomous Cloud Resilience and Carbon Optimization Platform"
+type: software
+version: 0.1.0
+date-released: 2026-11-30
+license: Apache-2.0
+repository-code: "https://github.com/Taiwooyewole/ARCOS-Platform"
+authors:
+  - family-names: Oyewole
+    given-names: Taiwo Olawunmi
+keywords:
+  - cloud resilience
+  - AIOps
+  - carbon-aware scheduling
+  - autonomous remediation
+  - DevOps governance
