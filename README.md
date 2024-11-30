@@ -7,7 +7,7 @@
 *A closed-loop control platform for cloud infrastructure: predict failures, remediate under governance, keep deployments stable, route traffic intelligently, and schedule workloads where the grid is cleanest — all in the same decision cycle.*
 
 [![CI](https://github.com/Taiwooyewole/ARCOS-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiwooyewole/ARCOS-Platform/actions/workflows/ci.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![Status: Alpha](https://img.shields.io/badge/status-alpha-orange.svg)](ROADMAP.md)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
@@ -118,4 +118,4 @@ Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.m
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE).

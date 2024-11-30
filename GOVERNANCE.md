@@ -1,6 +1,6 @@
 # Project Governance
 
-ARCOS is an open-source project released under the Apache License 2.0 and is not owned
+ARCOS is an open-source project released under the MIT License and is not owned
 by or affiliated with any employer of its contributors.
 
 ## Roles

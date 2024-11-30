@@ -4,7 +4,7 @@ title: "ARCOS: Autonomous Cloud Resilience and Carbon Optimization Platform"
 type: software
 version: 0.1.0
 date-released: 2026-11-30
-license: Apache-2.0
+license: MIT
 repository-code: "https://github.com/Taiwooyewole/ARCOS-Platform"
 authors:
   - family-names: Oyewole
