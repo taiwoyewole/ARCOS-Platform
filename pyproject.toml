@@ -7,7 +7,7 @@ name = "arcos-platform"
 version = "0.1.0"
 description = "ARCOS: Autonomous Cloud Resilience and Carbon Optimization — a closed-loop reference implementation for predictive failure scoring, governed remediation, deployment governance, traffic optimization, and carbon-aware scheduling."
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [{ name = "Taiwo Olawunmi Oyewole" }]
 keywords = ["sre", "aiops", "cloud", "resilience", "carbon-aware", "kubernetes", "observability", "remediation"]
@@ -15,7 +15,7 @@ classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
   "Intended Audience :: System Administrators",
-  "License :: OSI Approved :: Apache Software License",
+  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
