@@ -35,3 +35,10 @@ def test_drop_is_also_anomalous(bus: EventBus) -> None:
 def test_unknown_component_has_zero_risk(bus: EventBus) -> None:
     engine = PredictiveFailureEngine(bus)
     assert engine.risk_of("ghost") == 0.0
+
+
+def test_no_alerts_during_warmup(bus: EventBus) -> None:
+    engine = PredictiveFailureEngine(bus, window=20, alert_threshold=0.7)
+    feed(engine, [40, 41, 400, 42, 39, 400, 41, 40, 43, 40])
+    assert bus.history("risk.alert") == []
+    assert engine.risk_of("svc") < 0.05

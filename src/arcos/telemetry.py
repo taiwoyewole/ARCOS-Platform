@@ -36,13 +36,17 @@ class TelemetryWindow:
     def metrics_for(self, component: str) -> dict[str, deque[float]]:
         return {m: v for (c, m), v in self._series.items() if c == component}
 
-    @staticmethod
-    def zscore(series: deque[float]) -> float:
+    MIN_BASELINE = 10
+
+    @classmethod
+    def zscore(cls, series: deque[float]) -> float:
         """Z-score of the latest value against the *preceding* values in the window.
 
-        Returns 0.0 when there is not enough history or the baseline has no variance.
+        Returns 0.0 until at least ``MIN_BASELINE`` prior samples exist, so a component is
+        never scored against a baseline too short to be meaningful (warm-up suppression).
+        Also returns 0.0 when the baseline has no variance and the latest value matches it.
         """
-        if len(series) < 3:
+        if len(series) <= cls.MIN_BASELINE:
             return 0.0
         *baseline, latest = series
         n = len(baseline)
