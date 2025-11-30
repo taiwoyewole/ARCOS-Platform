@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- Predictive Failure Engine no longer scores components until ten baseline samples exist, removing spurious alerts during warm-up.
+
 ## [0.1.0] - 2026-11-30
 
 ### Added
