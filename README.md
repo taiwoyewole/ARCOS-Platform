@@ -97,7 +97,7 @@ Every module is independently usable and every integration point is a plain Pyth
 ARCOS is in **alpha**. This repository is the reference implementation of the architecture and event contract. The algorithms shipped here are deliberately simple and auditable (z-score anomaly detection, utility-based action selection, softmax routing, greedy carbon placement). Production-grade adapters are on the [roadmap](ROADMAP.md):
 
 - [x] Event bus, telemetry windows, and the five-module closed loop
-- [x] Full test suite, strict typing, CI across Python 3.9–3.12
+- [x] Full test suite, strict typing, CI across Python 3.9–3.13
 - [ ] Kubernetes executor and Prometheus telemetry adapter
 - [ ] Electricity Maps / WattTime carbon-intensity adapters
 - [ ] Pluggable LSTM / Isolation Forest scorer
