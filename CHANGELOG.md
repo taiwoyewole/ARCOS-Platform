@@ -23,7 +23,7 @@ All notable changes to this project are documented here. The format follows
 - Module 5 `CarbonScheduler` with latency-bounded, risk-gated lowest-carbon placement.
 - `ControlLoop` tying all five modules into one synchronous cycle.
 - `arcos demo` CLI with fault injection and audit trail.
-- Test suite (30 tests), strict mypy, ruff, CI matrix for Python 3.9–3.12, Dockerfile.
+- Test suite (30 tests), strict mypy, ruff, CI matrix for Python 3.9–3.13, Dockerfile.
 
 [Unreleased]: https://github.com/Taiwooyewole/ARCOS-Platform/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/Taiwooyewole/ARCOS-Platform/releases/tag/v0.1.0

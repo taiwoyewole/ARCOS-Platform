@@ -14,7 +14,7 @@ pre-commit install    # optional, runs ruff on commit
 make lint typecheck test
 ```
 
-CI runs the same three targets on Python 3.9 through 3.12 plus a Docker build. Coverage must stay at or above 90%.
+CI runs the same three targets on Python 3.9 through 3.13 plus a Docker build. Coverage must stay at or above 90%.
 
 ## What to work on
 
