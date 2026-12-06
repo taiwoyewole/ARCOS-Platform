@@ -12,7 +12,7 @@ requires-python = ">=3.9"
 authors = [{ name = "Taiwo Olawunmi Oyewole" }]
 keywords = ["sre", "aiops", "cloud", "resilience", "carbon-aware", "kubernetes", "observability", "remediation"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
   "Intended Audience :: System Administrators",
   "License :: OSI Approved :: MIT License",

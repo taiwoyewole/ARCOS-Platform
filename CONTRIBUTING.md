@@ -20,7 +20,7 @@ CI runs the same three targets on Python 3.9 through 3.13 plus a Docker build. C
 
 - Issues labelled **good first issue** are scoped and self-contained.
 - Issues labelled **adapter** are integrations with real systems (Kubernetes, Prometheus, Electricity Maps, NATS). These are the highest-value contributions right now.
-- Anything on the [roadmap](ROADMAP.md) is fair game; open an issue first so we can agree on the interface.
+- For anything else, open an issue first so we can agree on the interface.
 
 ## Ground rules for changes
 

@@ -5,7 +5,7 @@ by or affiliated with any employer of its contributors.
 
 ## Roles
 
-- **Maintainer** — merges pull requests, cuts releases, and owns the roadmap. Currently
+- **Maintainer** — merges pull requests, cuts releases, and sets project direction. Currently
   the project founder (see `.github/CODEOWNERS`).
 - **Contributor** — anyone who has had a pull request merged.
 - **Adapter owner** — a contributor who maintains one integration (e.g. the Kubernetes
@@ -26,5 +26,5 @@ have at least three maintainers from different organizations before a 1.0 releas
 
 ## Path to a foundation
 
-The roadmap targets submission to the CNCF Sandbox once the Kubernetes and Prometheus
+The project targets submission to the CNCF Sandbox once the Kubernetes and Prometheus
 adapters are stable. At that point governance will move to the foundation's model.

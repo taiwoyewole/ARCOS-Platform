@@ -9,7 +9,6 @@
 [![CI](https://github.com/Taiwooyewole/ARCOS-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiwooyewole/ARCOS-Platform/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
-[![Status: Alpha](https://img.shields.io/badge/status-alpha-orange.svg)](ROADMAP.md)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 
 </div>
@@ -94,7 +93,7 @@ Every module is independently usable and every integration point is a plain Pyth
 
 ## Project status
 
-This repository is the reference implementation of the architecture and event contract. The algorithms shipped here are deliberately simple and auditable (z-score anomaly detection, utility-based action selection, softmax routing, greedy carbon placement). Production-grade adapters are on the [roadmap](ROADMAP.md):
+ARCOS is in active use. This repository is the reference implementation of the architecture and event contract. The algorithms shipped here are deliberately simple and auditable (z-score anomaly detection, utility-based action selection, softmax routing, greedy carbon placement). Shipped and planned:
 
 - [x] Event bus, telemetry windows, and the five-module closed loop
 - [x] Full test suite, strict typing, CI across Python 3.9–3.13
