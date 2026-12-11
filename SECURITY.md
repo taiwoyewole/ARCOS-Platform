@@ -24,3 +24,6 @@ credit reporters in the release notes unless they prefer otherwise.
 - The reference `EventBus` is in-process and unauthenticated by design. Deployments must
   use a transport with authentication and encryption.
 - The default `Executor` is a no-op. Real executors must enforce least privilege.
+- Audit logs written with `arcos demo --audit-log`, or exported from `EventBus.history()`,
+  contain component, region, and workload names. Treat them as internal data and redact
+  them before attaching them to a public issue.

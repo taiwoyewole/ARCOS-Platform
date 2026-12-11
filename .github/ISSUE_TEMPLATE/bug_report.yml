@@ -6,7 +6,9 @@ body:
     id: what
     attributes:
       label: What happened?
-      description: Include the event trail from `bus.history()` if relevant.
+      description: >-
+        Include the event trail from `bus.history()` if relevant. For the demo, attach the
+        file written by `arcos demo --audit-log audit.jsonl`, with any internal names redacted.
     validations:
       required: true
   - type: textarea

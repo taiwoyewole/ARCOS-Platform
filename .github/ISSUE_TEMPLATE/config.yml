@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Documentation
+    url: https://github.com/taiwoyewole/ARCOS-Platform/tree/main/docs
+    about: Architecture, the event contract, and the extension points of each module
   - name: Security vulnerability
     url: https://github.com/taiwoyewole/ARCOS-Platform/security/advisories/new
     about: Report privately; see SECURITY.md

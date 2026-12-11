@@ -14,7 +14,9 @@ pre-commit install    # optional, runs ruff on commit
 make lint typecheck test
 ```
 
-CI runs the same three targets on Python 3.9 through 3.13 plus a Docker build. Coverage must stay at or above 90%.
+CI runs the same three targets on Python 3.9 through 3.13 plus a Docker build. It also runs `arcos demo --audit-log` and checks that the log parses and records a `risk.alert`. Coverage must stay at or above 90%.
+
+When a change alters what the loop decides, run `arcos demo --audit-log audit.jsonl` before and after and compare the two files; the diff of events is the clearest description of the behaviour change for a reviewer.
 
 ## What to work on
 
