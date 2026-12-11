@@ -89,6 +89,8 @@ for event in loop.bus.history():
     print(event.topic, event.payload)
 ```
 
+To keep the full event history for offline review, add `--audit-log audit.jsonl`; every bus event is written as one JSON object per line.
+
 Every module is independently usable and every integration point is a plain Python callable, so you can swap in a real anomaly model, a Kubernetes executor, or a live carbon-intensity feed without touching the loop. See [docs/modules/](docs/modules/) for the extension points.
 
 ## Project status

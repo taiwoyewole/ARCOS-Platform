@@ -3,17 +3,28 @@
 from __future__ import annotations
 
 import argparse
+import json
 import random
 import sys
+from pathlib import Path
 
 from arcos import __version__
+from arcos.bus import Event
 from arcos.carbon import Region, Workload
 from arcos.govern import Deployment
 from arcos.loop import ControlLoop
 from arcos.telemetry import Sample
 
 
-def _simulate(ticks: int, seed: int, fault_at: int) -> int:
+def _write_audit_log(path: Path, events: list[Event]) -> None:
+    """Write the full bus history to ``path`` as JSON Lines, one event per line."""
+    with path.open("w", encoding="utf-8") as fh:
+        for e in events:
+            record = {"ts": e.ts, "topic": e.topic, "payload": e.payload}
+            fh.write(json.dumps(record, default=str) + "\n")
+
+
+def _simulate(ticks: int, seed: int, fault_at: int, audit_log: Path | None = None) -> int:
     rng = random.Random(seed)
     loop = ControlLoop(window=30, alert_threshold=0.7)
 
@@ -79,6 +90,11 @@ def _simulate(ticks: int, seed: int, fault_at: int) -> int:
             "config.rolled_back",
         }:
             print(f"  {e.topic:<24} {e.payload}")
+
+    if audit_log is not None:
+        history = loop.bus.history()
+        _write_audit_log(audit_log, history)
+        print(f"\nWrote {len(history)} events to {audit_log}")
     return 0
 
 
@@ -90,9 +106,15 @@ def main(argv: list[str] | None = None) -> int:
     demo.add_argument("--ticks", type=int, default=40)
     demo.add_argument("--seed", type=int, default=7)
     demo.add_argument("--fault-at", type=int, default=25)
+    demo.add_argument(
+        "--audit-log",
+        type=Path,
+        metavar="PATH",
+        help="write every bus event to PATH as JSON Lines",
+    )
     args = parser.parse_args(argv)
     if args.command == "demo":
-        return _simulate(args.ticks, args.seed, args.fault_at)
+        return _simulate(args.ticks, args.seed, args.fault_at, args.audit_log)
     return 1
 
 
