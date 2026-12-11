@@ -8,6 +8,11 @@ on:
 permissions:
   contents: read
 
+# A newer push to the same branch or pull request supersedes the run in progress.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     name: Python ${{ matrix.python-version }}
@@ -38,7 +43,19 @@ jobs:
       - name: Test
         run: pytest --cov=arcos --cov-report=xml --cov-fail-under=90
       - name: Smoke-test CLI
-        run: arcos demo --ticks 30 --fault-at 22
+        run: arcos demo --ticks 30 --fault-at 22 --audit-log audit.jsonl
+      - name: Validate audit log
+        run: |
+          python - <<'PY'
+          import json
+
+          with open("audit.jsonl", encoding="utf-8") as fh:
+              events = [json.loads(line) for line in fh]
+          assert events, "audit log is empty"
+          assert all({"ts", "topic", "payload"} <= set(e) for e in events)
+          assert any(e["topic"] == "risk.alert" for e in events), "no risk.alert recorded"
+          print(f"{len(events)} events, {len({e['topic'] for e in events})} topics")
+          PY
 
   docker:
     name: Docker build
