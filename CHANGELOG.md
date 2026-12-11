@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 - `arcos demo --audit-log PATH` writes every bus event to a JSON Lines file for offline review.
+- `py.typed` marker, so type checkers in downstream projects use the package's annotations.
 
 ### Fixed
 - Predictive Failure Engine no longer scores components until ten baseline samples exist, removing spurious alerts during warm-up.
