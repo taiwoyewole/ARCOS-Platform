@@ -6,6 +6,12 @@ version: 0.1.0
 date-released: 2026-11-30
 license: MIT
 repository-code: "https://github.com/taiwoyewole/ARCOS-Platform"
+url: "https://github.com/taiwoyewole/ARCOS-Platform/tree/main/docs"
+abstract: >-
+  ARCOS is a closed-loop control platform for cloud infrastructure. Five modules share one
+  event bus and act in the same decision cycle: predictive failure scoring, governed
+  autonomous remediation, deployment governance with versioned rollback, risk-aware traffic
+  optimization, and carbon-aware workload scheduling.
 authors:
   - family-names: Oyewole
     given-names: Taiwo Olawunmi
