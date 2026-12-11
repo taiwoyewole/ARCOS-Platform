@@ -6,7 +6,7 @@
 
 *A closed-loop control platform for cloud infrastructure: predict failures, remediate under governance, keep deployments stable, route traffic intelligently, and schedule workloads where the grid is cleanest — all in the same decision cycle.*
 
-[![CI](https://github.com/Taiwooyewole/ARCOS-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Taiwooyewole/ARCOS-Platform/actions/workflows/ci.yml)
+[![CI](https://github.com/taiwoyewole/ARCOS-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/taiwoyewole/ARCOS-Platform/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
@@ -43,7 +43,7 @@ The [`ControlLoop`](src/arcos/loop.py) runs them in order on every tick. Read [d
 ## Quick start
 
 ```bash
-git clone https://github.com/Taiwooyewole/ARCOS-Platform.git
+git clone https://github.com/taiwoyewole/ARCOS-Platform.git
 cd ARCOS-Platform
 python -m pip install -e ".[dev]"
 arcos demo --ticks 40 --fault-at 25
@@ -109,7 +109,7 @@ ARCOS synthesizes a line of peer-reviewed work by its author on AI-based inciden
 
 ## Contributing
 
-Contributions are welcome, from a typo fix to a new adapter. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issue](https://github.com/Taiwooyewole/ARCOS-Platform/labels/good%20first%20issue) label. This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
+Contributions are welcome, from a typo fix to a new adapter. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issue](https://github.com/taiwoyewole/ARCOS-Platform/labels/good%20first%20issue) label. This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
 
 ## Security
 

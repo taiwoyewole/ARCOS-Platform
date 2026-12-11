@@ -12,7 +12,7 @@ ARCOS executes remediation actions against infrastructure. A flaw in the Governa
 the action selector, or an executor adapter could cause real damage in a deployment.
 Please report such issues privately.
 
-- Open a private report at **https://github.com/Taiwooyewole/ARCOS-Platform/security/advisories/new**, or
+- Open a private report at **https://github.com/taiwoyewole/ARCOS-Platform/security/advisories/new**, or
 - Contact the maintainer listed in `.github/CODEOWNERS` through GitHub.
 
 Please include a reproduction and the module involved. You will get an acknowledgement

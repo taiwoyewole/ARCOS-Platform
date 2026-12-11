@@ -34,10 +34,10 @@ dev = ["pytest>=7", "pytest-cov>=4", "ruff>=0.4", "mypy>=1.8"]
 arcos = "arcos.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Taiwooyewole/ARCOS-Platform"
-Documentation = "https://github.com/Taiwooyewole/ARCOS-Platform/tree/main/docs"
-Issues = "https://github.com/Taiwooyewole/ARCOS-Platform/issues"
-Changelog = "https://github.com/Taiwooyewole/ARCOS-Platform/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/taiwoyewole/ARCOS-Platform"
+Documentation = "https://github.com/taiwoyewole/ARCOS-Platform/tree/main/docs"
+Issues = "https://github.com/taiwoyewole/ARCOS-Platform/issues"
+Changelog = "https://github.com/taiwoyewole/ARCOS-Platform/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

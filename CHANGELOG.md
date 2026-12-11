@@ -25,5 +25,5 @@ All notable changes to this project are documented here. The format follows
 - `arcos demo` CLI with fault injection and audit trail.
 - Test suite (30 tests), strict mypy, ruff, CI matrix for Python 3.9–3.13, Dockerfile.
 
-[Unreleased]: https://github.com/Taiwooyewole/ARCOS-Platform/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Taiwooyewole/ARCOS-Platform/releases/tag/v0.1.0
+[Unreleased]: https://github.com/taiwoyewole/ARCOS-Platform/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/taiwoyewole/ARCOS-Platform/releases/tag/v0.1.0

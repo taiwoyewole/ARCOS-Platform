@@ -6,7 +6,7 @@ architecture you are contributing to is described in [docs/architecture.md](docs
 ## Development setup
 
 ```bash
-git clone https://github.com/Taiwooyewole/ARCOS-Platform.git
+git clone https://github.com/taiwoyewole/ARCOS-Platform.git
 cd ARCOS-Platform
 python -m venv .venv && source .venv/bin/activate
 make install          # pip install -e ".[dev]"
